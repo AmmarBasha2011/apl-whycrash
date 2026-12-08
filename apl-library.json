@@ -1,0 +1,20 @@
+{
+  "name": "whycrash",
+  "package": "WhyCrash",
+  "version": "1.0.0",
+  "title": "مكتبة whycrash — مكتبة WhyCrash للغة APL للغة APL",
+  "description": "مكتبة WhyCrash للغة APL. كلمات عربية للغة APL تلف حزمة WhyCrash.",
+  "entry": "whycrash_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "WhyCrash"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "whycrash"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-whycrash"
+}
