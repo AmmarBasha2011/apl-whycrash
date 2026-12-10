@@ -3,7 +3,7 @@
  "package": "WhyCrash",
  "version": "1.0.0",
  "title": "مكتبة whycrash للغة APL",
- "description": "مكتبة WhyCrash للغة APL. كلمات عربية للغة APL تلف حزمة WhyCrash.",
+ "description": "التقاط أخطاء الشيفرة واقتراح إصلاحها بأسماء عربية: السياق والتشخيص.",
  "entry": "whycrash_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
